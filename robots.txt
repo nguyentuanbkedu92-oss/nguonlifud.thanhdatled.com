@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nguonlifud.thanhdatled.com/sitemap.xml
